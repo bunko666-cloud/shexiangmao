@@ -1,0 +1,7 @@
+comment = 'shexiangmao (麝香貓): in-database multidimensional calculation for PostgreSQL'
+default_version = '0.1.0'
+module_pathname = '$libdir/shexiangmao'
+relocatable = false
+schema = shexiangmao
+superuser = true
+trusted = false
