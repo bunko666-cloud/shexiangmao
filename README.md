@@ -1,5 +1,9 @@
 # shexiangmao（台灣麝香貓）v0.1.0
 
+![台灣麝香貓 shexiangmao Logo](docs/shexiangmao-logo.png)
+
+![台灣麝香貓 shexiangmao Hero](docs/shexiangmao-hero.jpg)
+
 PostgreSQL 19 裡的多維度計算。維度、成員、父子階層、量值和事實放在表裡，對外用 view 和 SQL 函式讀取。
 
 這不是 Microsoft MDX，也不另做立方體伺服器。
